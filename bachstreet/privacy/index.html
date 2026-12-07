@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Bachstreet Bot</title>
+  <meta name="description" content="How Bachstreet Bot, a practice bot for Discord, collects, uses, and protects your information.">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap">
+  <link rel="stylesheet" href="/bachstreet/legal.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/bachstreet/privacy"><i class="ph ph-music-notes" aria-hidden="true"></i> Bachstreet Bot</a>
+      <nav class="doc-switch" aria-label="Legal documents">
+        <a href="/bachstreet/tos"><i class="ph ph-scroll" aria-hidden="true"></i> Terms</a>
+        <a href="/bachstreet/privacy" aria-current="page"><i class="ph ph-shield-check" aria-hidden="true"></i> Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="layout">
+    <div class="doc-title">
+      <h1>Privacy Policy</h1>
+      <ul class="meta">
+        <li><i class="ph ph-calendar-blank" aria-hidden="true"></i> Effective December 7, 2026</li>
+        <li><i class="ph ph-clock" aria-hidden="true"></i> About 7 minutes to read</li>
+      </ul>
+    </div>
+
+    <details class="toc" open>
+      <summary><i class="ph ph-list-bullets" aria-hidden="true"></i> On this page <i class="ph ph-caret-down chev" aria-hidden="true"></i></summary>
+      <nav aria-label="Table of contents">
+        <ol>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#collect">Information we collect</a></li>
+          <li><a href="#not-collect">What we don't collect</a></li>
+          <li><a href="#use">How we use information</a></li>
+          <li><a href="#visible">What others can see</a></li>
+          <li><a href="#sharing">Sharing</a></li>
+          <li><a href="#storage">Storage and security</a></li>
+          <li><a href="#retention">How long we keep it</a></li>
+          <li><a href="#choices">Your choices and rights</a></li>
+          <li><a href="#children">Children</a></li>
+          <li><a href="#changes">Changes to this policy</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+    </details>
+
+    <article class="content">
+      <aside class="summary" aria-label="Summary">
+        <h2><i class="ph ph-lightning" aria-hidden="true"></i> The short version</h2>
+        <ul>
+          <li><i class="ph ph-timer" aria-hidden="true"></i><span>We store your Discord user ID together with your practice sessions: how long you practiced, when, and the topic you entered.</span></li>
+          <li><i class="ph ph-microphone-slash" aria-hidden="true"></i><span>We never record, store, or listen to voice audio.</span></li>
+          <li><i class="ph ph-hand-coins" aria-hidden="true"></i><span>We don't sell your data or use it for advertising.</span></li>
+          <li><i class="ph ph-trash" aria-hidden="true"></i><span>You can ask us to delete your data at any time through our support server.</span></li>
+        </ul>
+      </aside>
+
+      <section id="overview">
+        <h2><span class="num">1</span> Overview</h2>
+        <p>Bachstreet Bot ("the bot", "we", "us") is a Discord bot that helps musicians practice. It creates private practice rooms in voice channels, keeps track of how long you practice, and posts practice logs. This policy explains what information the bot handles when you use it in a Discord server, and why.</p>
+        <p>The bot runs inside Discord, so <a href="https://discord.com/privacy" rel="noopener">Discord's Privacy Policy</a> covers everything Discord itself does with your account and messages. This policy covers only what Bachstreet Bot does.</p>
+      </section>
+
+      <section id="collect">
+        <h2><span class="num">2</span> Information we collect</h2>
+        <p>We only collect information the bot needs to work. Most of it is created when you use a practice feature.</p>
+
+        <ul class="data-list">
+          <li>
+            <i class="ph ph-identification-badge" aria-hidden="true"></i>
+            <div><strong>Discord identifiers</strong><span>Your Discord user ID, and the IDs of servers and channels the bot is set up in. The bot reads your username, display name, avatar, and join dates from Discord when it needs to show them (for example in <code>/profile</code>), but doesn't keep separate copies of them.</span></div>
+          </li>
+          <li>
+            <i class="ph ph-timer" aria-hidden="true"></i>
+            <div><strong>Practice activity</strong><span>For each practice session: start and end time, duration, and the topic you set (for example "Bach Cello Suite No. 1"). We also keep running totals: total practice time, longest session, and date of your last session.</span></div>
+          </li>
+          <li>
+            <i class="ph ph-sliders-horizontal" aria-hidden="true"></i>
+            <div><strong>Preferences</strong><span>Your practice log color, whether logs are sent to your DMs, and up to 15 topic shortcuts you save with <code>/topic add</code>.</span></div>
+          </li>
+          <li>
+            <i class="ph ph-gear-six" aria-hidden="true"></i>
+            <div><strong>Server settings</strong><span>When a server admin runs setup: the server ID, the IDs of the practice category and channels, the custom practice room name, and the logging and receipt channels they choose.</span></div>
+          </li>
+          <li>
+            <i class="ph ph-chat-text" aria-hidden="true"></i>
+            <div><strong>Messages in specific features</strong><span>Bachstreet Bot reads message content only for the features described below. Apart from feedback, it doesn't save message content in its own database.</span></div>
+          </li>
+          <li>
+            <i class="ph ph-terminal-window" aria-hidden="true"></i>
+            <div><strong>Technical logs</strong><span>Operational and error logs for keeping the bot running and fixing problems. They may include IDs and event details received from Discord.</span></div>
+          </li>
+        </ul>
+
+        <h3>Features that handle message content</h3>
+        <ul>
+          <li><strong>Voice channel receipts:</strong> if a server admin turns receipts on, messages and attachments posted in a practice room's text chat are copied into a thread in a channel the admin chooses. The copies live in that Discord server, not in our database.</li>
+          <li><strong>Feedback form:</strong> if you submit feedback with <code>/feedback</code>, we store what you wrote, the feedback type, your user ID, the server ID, and the time, and post a copy to the maintainers' feedback channel.</li>
+          <li><strong>Community moderation tools (Bachstreet community server only):</strong> staff can flag a message, which posts a copy of it with your username to a private moderation channel. Messages sent in the designated zen-mode channel are deleted automatically and are used only to switch your roles.</li>
+        </ul>
+      </section>
+
+      <section id="not-collect">
+        <h2><span class="num">3</span> What we don't collect</h2>
+        <ul>
+          <li>Voice or video. Bachstreet Bot can mute, unmute, and move members in practice rooms, but it never records or listens.</li>
+          <li>Your direct messages with other people. The bot only sends you DMs (practice logs) if you turn that on.</li>
+          <li>Passwords, email addresses, payment details, or location.</li>
+          <li>Information from servers where Bachstreet Bot isn't installed.</li>
+        </ul>
+      </section>
+
+      <section id="use">
+        <h2><span class="num">4</span> How we use information</h2>
+        <ul>
+          <li>To run practice rooms: creating channels, muting listeners, and ending sessions.</li>
+          <li>To log practice time and show it in practice logs, <code>/time</code>, <code>/profile</code>, and leaderboards.</li>
+          <li>To suggest topics from your recent sessions and saved shortcuts when you start practicing.</li>
+          <li>To apply server settings chosen by admins.</li>
+          <li>To answer feedback, fix bugs, prevent abuse, and keep the bot reliable.</li>
+        </ul>
+        <p>We don't use your information for advertising or profiling, and we don't use it to train AI models.</p>
+      </section>
+
+      <section id="visible">
+        <h2><span class="num">5</span> What others can see</h2>
+        <p>Some features post your activity inside Discord, where other people can see it:</p>
+        <ul>
+          <li>Practice logs, with your session history and topics, posted in a server's logging channel if the admins enabled one.</li>
+          <li>Your profile stats (total time, longest session, last session) to anyone in a shared server who runs <code>/profile</code> on you.</li>
+          <li>Session messages in the practice room text channel, and receipts if the server enabled them.</li>
+          <li>Leaderboard rankings, where the feature is available.</li>
+        </ul>
+        <p>Who can see these channels is controlled by each server's permissions, which are set by that server's admins.</p>
+      </section>
+
+      <section id="sharing">
+        <h2><span class="num">6</span> Sharing</h2>
+        <p>We don't sell, rent, or trade personal information. We share it only:</p>
+        <ul>
+          <li><strong>With Discord</strong>, because sending messages and changing channels happens through Discord's API.</li>
+          <li><strong>With our hosting provider</strong>, which runs the server and database for us and has no right to use the data for its own purposes.</li>
+          <li><strong>When the law requires it</strong>, or to protect the safety of our users or the public.</li>
+        </ul>
+      </section>
+
+      <section id="storage">
+        <h2><span class="num">7</span> Storage and security</h2>
+        <p>Data is stored in a PostgreSQL database on a private server that only the maintainers can access. The database isn't reachable from the public internet, and the bot's credentials are kept out of our source code.</p>
+        <div class="callout"><i class="ph ph-info" aria-hidden="true"></i><span>No system is perfectly secure. If we learn of a breach that affects your information, we'll announce it in our support server.</span></div>
+      </section>
+
+      <section id="retention">
+        <h2><span class="num">8</span> How long we keep it</h2>
+        <ul>
+          <li><strong>Practice history, totals, preferences, and topic shortcuts:</strong> kept until you ask us to delete them, or until we shut down the service.</li>
+          <li><strong>Server settings:</strong> deleted when admins delete the practice category or run setup again. We delete them on request too.</li>
+          <li><strong>Feedback:</strong> kept as long as it's useful for improving the bot, then deleted.</li>
+          <li><strong>Technical logs:</strong> overwritten each time the bot restarts.</li>
+          <li><strong>Messages posted in Discord</strong> (practice logs, receipts): these live in the Discord server, and that server's admins control them. Removing Bachstreet Bot doesn't delete them.</li>
+        </ul>
+      </section>
+
+      <section id="choices">
+        <h2><span class="num">9</span> Your choices and rights</h2>
+        <ul>
+          <li>Turn practice log DMs on or off with <code>/log dm</code>.</li>
+          <li>Remove saved topics with <code>/topic remove</code>.</li>
+          <li>Stop being tracked by not using practice rooms. Sessions start only when you join a practice room or run <code>/practice</code>.</li>
+          <li>Ask for a copy of your data, a correction, or deletion of all data tied to your user ID by contacting us (see <a href="#contact">Contact</a>). We'll respond within 30 days.</li>
+        </ul>
+        <p>Depending on where you live (for example in the EU, UK, or California), you may have more rights under local law, such as the right to object to processing or to complain to a data protection authority. We handle information on the basis of providing the service you asked for, and our legitimate interest in keeping it safe and working.</p>
+      </section>
+
+      <section id="children">
+        <h2><span class="num">10</span> Children</h2>
+        <p>Bachstreet Bot is meant for people allowed to use Discord, which means at least 13 years old, or the minimum age in your country if that's higher. We don't knowingly collect information from younger children. If you think a child's data has reached us, contact us and we'll delete it.</p>
+      </section>
+
+      <section id="changes">
+        <h2><span class="num">11</span> Changes to this policy</h2>
+        <p>We may update this policy as the bot changes. When we do, we'll change the effective date at the top. For significant changes, we'll also post a notice in our support server. If you keep using Bachstreet Bot after an update, the new policy applies.</p>
+      </section>
+
+      <section id="contact">
+        <h2><span class="num">12</span> Contact</h2>
+        <p>For privacy questions or data requests, join our support server and message a maintainer:</p>
+        <p><a href="https://discord.gg/practice" rel="noopener"><i class="ph ph-discord-logo" aria-hidden="true"></i> discord.gg/practice</a></p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>© 2026 Bachstreet Bot</span>
+      <span><a href="/bachstreet/tos">Terms of Service</a> · <a href="/bachstreet/privacy">Privacy Policy</a></span>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top"><i class="ph ph-arrow-up" aria-hidden="true"></i></button>
+  <script src="/bachstreet/legal.js"></script>
+</body>
+</html>
